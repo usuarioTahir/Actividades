@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cajita de colores</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #7dd3c0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 600px;
+            background-color: #e8e8e8;
+            border: 8px solid #8b8b8b;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .botonsitos {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .botonsitos span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .botonsitos .rojo {
+            background-color: #ff5f56;
+        }
+
+        .botonsitos .amarillo {
+            background-color: #ffbd2e;
+        }
+
+        .botonsitos .verde {
+            background-color: #27c93f;
+        }
+
+        .cajita {
+            background-color: white;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        header {
+            display: flex;
+            gap: 10px;
+            height: 80px;
+        }
+
+        .uno-izquierda {
+            flex: 1;
+            background-color: #ff5757;
+        }
+
+        .uno-derecha {
+            flex: 1;
+            background-color: #ff5757;
+        }
+
+        main {
+            display: flex;
+            gap: 10px;
+            height: 200px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #ffa94d;
+        }
+
+        .main-content {
+            flex: 1.4;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content-1 {
+            flex: 1;
+            background-color: #a8167d;
+        }
+
+        .content-2 {
+            flex: 1;
+            background-color: #a8167d;
+        }
+
+        footer {
+            display: flex;
+            gap: 10px;
+            height: 60px;
+        }
+
+        .footer-1, .footer-2, .footer-3 {
+            flex: 1;
+            background-color: #0a5c6b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="botonsitos">
+            <span class="rojo"></span>
+            <span class="amarillo"></span>
+            <span class="verde"></span>
+        </div>
+        
+        <div class="cajita">
+            <header>
+                <div class="uno-izquierda"></div>
+                <div class="uno-derecha"></div>
+            </header>
+
+            <main>
+                <aside></aside>
+                <div class="main-content">
+                    <div class="content-1"></div>
+                    <div class="content-2"></div>
+                </div>
+            </main>
+
+            <footer>
+                <div class="footer-1"></div>
+                <div class="footer-2"></div>
+                <div class="footer-3"></div>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
